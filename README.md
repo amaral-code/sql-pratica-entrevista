@@ -1,7 +1,7 @@
 # SQL para entrevista sênior: prática sem IA
 
 Doze tópicos, os padrões que aparecem em entrevistas de engenharia e análise de dados e nos meus projetos
-([ledgerline](https://github.com/amaral-code/ledgerline) e os outros do portfólio). Cada tópico tem
+([ledgerline](https://github.com/amaral-code/ledgerline), [portfolio-sql-kaggle](https://github.com/amaral-code/portfolio-sql-kaggle) e os próximos). Cada tópico tem
 enunciado, dicas escondidas, gabarito que **roda de verdade** (CI) e um roteiro de como explicar em voz alta.
 
 ## Como usar
