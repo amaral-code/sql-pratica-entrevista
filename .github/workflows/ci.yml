@@ -20,3 +20,7 @@ jobs:
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
         run: ./scripts/rodar_gabarito.sh
+      - name: Conferidor de respostas detecta acerto e erro em todo exercício
+        env:
+          DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+        run: python3 scripts/conferir.py --self-test
