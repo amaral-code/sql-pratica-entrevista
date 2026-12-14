@@ -16,7 +16,20 @@ A base `pratica` é uma loja online pequena (300 clientes, 3.000 pedidos, 4.858 
 gerada com `setseed`: **todo mundo obtém os mesmos números**. Ela tem sujeira de propósito: clientes que
 nunca compram, produtos que nunca vendem, pagamentos a menor, eventos duplicados e cupons `NULL`.
 
-**Regra:** escreva a sua solução antes de abrir as dicas. Só olhe o gabarito depois de rodar a sua.
+**Regra:** escreva a sua solução antes de abrir as dicas, e confira **sem abrir o gabarito**:
+
+```bash
+python3 scripts/conferir.py 03 1 minha_resposta.sql     # tópico 03, exercício E1
+✗ 03 E1: resultado diferente           # esqueci o DESC: peguei os 3 MENOS vendidos
+  linhas:  você    24   esperado    24
+  colunas: você     4   esperado     4
+  20 linha(s) suas não estão no esperado; faltam 20 linha(s) esperadas
+  dicas: confira filtros (cancelados?), NULL, arredondamento e a ordem das colunas
+```
+
+O conferidor roda a sua query e a do gabarito e compara os resultados (ordem das linhas ignorada).
+Ele diz quantas linhas faltam ou sobram, mas não mostra a resposta. 41 exercícios são conferíveis assim. Os de
+transação, `EXPLAIN` e escrita (08–11 e alguns outros) você confere lendo o gabarito.
 `./scripts/rodar_gabarito.sh` recria a base e roda todas as respostas.
 
 ## Tópicos
